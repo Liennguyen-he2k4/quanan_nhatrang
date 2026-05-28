@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612213580302",
+    "project_id": "flutter-nhatrang-mapp",
+    "storage_bucket": "flutter-nhatrang-mapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612213580302:android:5918d8fe1ae60d1f81525f",
+        "android_client_info": {
+          "package_name": "com.example.nhatrang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDEed-bRENtwOh9CdFOa4OXEnJZ_2fYno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
